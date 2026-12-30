@@ -17,7 +17,7 @@ description = {
 }
 dependencies = {
   'lua >= 5.1',
-  'lua-resty-openssl >= 0.6.8'
+  'lua-resty-openssl >= 0.8.26'
 }
 build = {
   type = 'builtin',
